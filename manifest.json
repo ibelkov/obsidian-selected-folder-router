@@ -1,0 +1,9 @@
+{
+  "id": "selected-folder-router",
+  "name": "Selected Folder Router",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Routes new notes and new folders to the folder selected in the file explorer.",
+  "author": "belkovanya",
+  "isDesktopOnly": false
+}
